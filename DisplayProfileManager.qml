@@ -3,6 +3,7 @@ import Quickshell
 import qs.Common
 import qs.Modules.Plugins
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -82,7 +83,7 @@ PluginComponent {
             spacing: Theme.spacingXS
             anchors.verticalCenter: parent.verticalCenter
 
-            DankIcon {
+            DIcon {
                 name: DisplayProfileService.lastError.length > 0 ? "warning" : "desktop_windows"
                 color: DisplayProfileService.lastError.length > 0 ? Theme.error : Theme.surfaceText
                 size: Theme.iconSize - 6
@@ -106,7 +107,7 @@ PluginComponent {
         Column {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: DisplayProfileService.lastError.length > 0 ? "warning" : "desktop_windows"
                 color: DisplayProfileService.lastError.length > 0 ? Theme.error : Theme.surfaceText
                 size: Theme.iconSize - 6
@@ -139,7 +140,7 @@ PluginComponent {
                 anchors.horizontalCenter: parent.horizontalCenter
                 spacing: Theme.spacingM
 
-                DankIcon {
+                DIcon {
                     name: DisplayProfileService.lastError.length > 0 ? "warning" : "desktop_windows"
                     size: Theme.iconSizeLarge
                     color: DisplayProfileService.lastError.length > 0 ? Theme.error : Theme.primary
@@ -172,7 +173,7 @@ PluginComponent {
 
                 }
 
-                DankActionButton {
+                DActionButton {
                     id: closeButton
 
                     iconName: "close"
@@ -209,7 +210,7 @@ PluginComponent {
                         anchors.rightMargin: Theme.spacingM
                         spacing: Theme.spacingM
 
-                        DankIcon {
+                        DIcon {
                             name: "auto_mode"
                             color: Theme.primary
                             size: Theme.iconSize
@@ -279,7 +280,7 @@ PluginComponent {
                             anchors.rightMargin: Theme.spacingM
                             spacing: Theme.spacingM
 
-                            DankIcon {
+                            DIcon {
                                 name: profileRow.modelData.active ? "check_circle" : "settings_input_hdmi"
                                 color: profileRow.modelData.active ? Theme.primary : Theme.surfaceTextMedium
                                 size: Theme.iconSize
@@ -358,7 +359,7 @@ PluginComponent {
                 anchors.horizontalCenter: parent.horizontalCenter
                 spacing: Theme.spacingS
 
-                DankButton {
+                DButton {
                     text: DisplayProfileService.applying ? "Applying" : (root.autoEnabled ? "Disable auto" : "Enable auto")
                     iconName: "toggle_off"
                     enabled: !DisplayProfileService.busy

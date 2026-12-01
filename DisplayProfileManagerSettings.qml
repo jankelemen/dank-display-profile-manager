@@ -2,6 +2,7 @@ import QtQuick
 import qs.Common
 import qs.Modules.Plugins
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginSettings {
     pluginId: "displayProfileManager"
@@ -83,7 +84,7 @@ PluginSettings {
                         anchors.rightMargin: Theme.spacingM
                         spacing: Theme.spacingM
 
-                        DankIcon {
+                        DIcon {
                             name: row.modelData.active ? "check_circle" : "settings_input_hdmi"
                             color: row.modelData.active ? Theme.primary : Theme.surfaceTextMedium
                             size: Theme.iconSize - 2
